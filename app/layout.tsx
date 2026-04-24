@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: "Rifan Ardyansyah — Digital Product Builder",
   description:
     "Web developer dan digital product builder yang membantu organisasi dan bisnis membangun sistem digital yang transparan, efisien, dan mudah digunakan.",
+  verification: {
+    google: "google760e1fce8fe350a6",
+  },
 };
 
 export default function RootLayout({
