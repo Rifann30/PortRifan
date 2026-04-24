@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { projects } from './data/projects'
 
-const baseUrl = 'https://rifanardyansyah.vercel.app'
+const baseUrl = 'https://www.rifanardyansyah.my.id'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const projectRoutes = projects.map((project) => ({

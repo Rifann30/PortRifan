@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://rifanardyansyah.vercel.app/sitemap.xml',
+    sitemap: 'https://www.rifanardyansyah.my.id/sitemap.xml',
   }
 }
